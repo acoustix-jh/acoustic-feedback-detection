@@ -1,4 +1,3 @@
-cat > detect_mixed_feedback.py <<'PY'
 from pathlib import Path
 import csv
 
@@ -11,7 +10,7 @@ from scipy.signal import find_peaks
 # Experiment settings
 # ==========================================
 
-DATA_DIR = Path("mixed_dataset")
+DATA_DIR = Path("data/mixed_feedback")
 
 FEEDBACK_START_SEC = 3.0
 FEEDBACK_END_SEC = 8.0
@@ -594,4 +593,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-PY
