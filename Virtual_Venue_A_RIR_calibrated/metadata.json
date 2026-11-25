@@ -1,0 +1,271 @@
+{
+  "model": "Deterministic shoebox image source; constant positive real pressure reflection coefficient",
+  "fs_hz": 48000,
+  "speed_m_per_s": 343.0,
+  "room_m": [
+    20.0,
+    10.0,
+    4.0
+  ],
+  "microphone_m_center_origin": [
+    -7.0,
+    0.0,
+    0.0
+  ],
+  "source_positions_m_center_origin": {
+    "source_to_mic": [
+      -8.0,
+      0.0,
+      0.0
+    ],
+    "mainL_to_mic": [
+      -6.0,
+      -4.5,
+      0.0
+    ]
+  },
+  "energy_absorption": 0.26,
+  "pressure_reflection": 0.8602325267042626,
+  "sabine_rt60_s": 0.7740384615384616,
+  "path_cutoff_s": 2.2,
+  "convergence_cutoff_s": 1.6,
+  "fractional_delay_taps": 81,
+  "amplitude_reference": "1 m free field amplitude = 1; no individual normalization",
+  "limitations": [
+    "omnidirectional point sources and receiver",
+    "no air absorption, scattering, furniture, audience, transducer frequency response or electronic delay",
+    "positive frequency-independent reflection coefficient, idealized symmetric room; strong coherent modes possible",
+    "finite windowed sinc approximation; small pre-ringing around arrivals",
+    "DC/very-low-frequency behavior of idealized model not a calibrated physical pressure response"
+  ],
+  "paths": {
+    "source_to_mic": {
+      "path_count": 2249332,
+      "max_reflection_order": 207,
+      "direct_arrival_ms": 2.9154518950437316,
+      "direct_nearest_sample": 140,
+      "direct_amplitude_theoretical": 1.0,
+      "direct_nearest_sample_value": 0.994411826133728,
+      "peak_abs": 0.994411826133728,
+      "peak_sample": 140,
+      "length_samples": 105643,
+      "duration_s": 2.2008958333333335,
+      "rt": {
+        "EDT": {
+          "seconds": 1.175132470011172,
+          "r_squared": 0.9474515461877867,
+          "slope_db_per_s": -51.05807347781784,
+          "intercept_db": -3.410979085032096
+        },
+        "T20": {
+          "seconds": 1.2000259387563827,
+          "r_squared": 0.9950269243694506,
+          "slope_db_per_s": -49.99891924184532,
+          "intercept_db": -3.8377527207877966
+        },
+        "T30": {
+          "seconds": 1.3097590509236732,
+          "r_squared": 0.9939928902222753,
+          "slope_db_per_s": -45.80995256928102,
+          "intercept_db": -4.716037113724805
+        }
+      },
+      "short_cutoff_rt": {
+        "EDT": {
+          "seconds": 1.1751296470776795,
+          "r_squared": 0.9474517058170119,
+          "slope_db_per_s": -51.05819613113192,
+          "intercept_db": -3.4109804869873996
+        },
+        "T20": {
+          "seconds": 1.1999267150992134,
+          "r_squared": 0.9950258577842291,
+          "slope_db_per_s": -50.00305372402599,
+          "intercept_db": -3.8371406832359596
+        },
+        "T30": {
+          "seconds": 1.3094459695367258,
+          "r_squared": 0.9940110865214132,
+          "slope_db_per_s": -45.82090547900013,
+          "intercept_db": -4.713700917068741
+        }
+      },
+      "relative_l2_tail_difference_db": -62.84614715234267,
+      "response_at_762_db_nearest_fft_bin": 2.654247823577526,
+      "largest_local_peak_700_820_hz": 780.029296875,
+      "largest_local_peak_700_820_db": 9.343229458817326,
+      "max_complex_response_change_700_820_abs": 0.0015776020312698565,
+      "direct_first_order_verified": true,
+      "octave_band_t30": {
+        "63": {
+          "seconds": 1.4794983368887815,
+          "r_squared": 0.9909192169653164,
+          "slope_db_per_s": -40.554286884954024,
+          "intercept_db": -3.444238123430077
+        },
+        "125": {
+          "seconds": 1.5356974536687613,
+          "r_squared": 0.9837841290354004,
+          "slope_db_per_s": -39.07019566690091,
+          "intercept_db": -6.468457934271679
+        },
+        "250": {
+          "seconds": 1.4635549169283824,
+          "r_squared": 0.9909976118690936,
+          "slope_db_per_s": -40.99607012077432,
+          "intercept_db": -7.317342042741397
+        },
+        "500": {
+          "seconds": 1.3028251893757348,
+          "r_squared": 0.9776828231845791,
+          "slope_db_per_s": -46.05376107960406,
+          "intercept_db": -6.575059168448571
+        },
+        "1000": {
+          "seconds": 1.241796743225753,
+          "r_squared": 0.9923321614340977,
+          "slope_db_per_s": -48.317085970237784,
+          "intercept_db": -5.7934432587375895
+        },
+        "2000": {
+          "seconds": 1.2416887710148952,
+          "r_squared": 0.9883363659964721,
+          "slope_db_per_s": -48.321287427733566,
+          "intercept_db": -5.414658486357122
+        },
+        "4000": {
+          "seconds": 1.2299858424326753,
+          "r_squared": 0.996944547728934,
+          "slope_db_per_s": -48.781049285357255,
+          "intercept_db": -4.737723796296941
+        },
+        "8000": {
+          "seconds": 1.3153510254888134,
+          "r_squared": 0.9882361298048895,
+          "slope_db_per_s": -45.61519992558844,
+          "intercept_db": -5.334009605695397
+        }
+      },
+      "midband_354_1414_hz_t30": {
+        "seconds": 1.2574261552119317,
+        "r_squared": 0.9900780343444291,
+        "slope_db_per_s": -47.716519774385766,
+        "intercept_db": -6.044941937274939
+      }
+    },
+    "mainL_to_mic": {
+      "path_count": 2249406,
+      "max_reflection_order": 207,
+      "direct_arrival_ms": 13.43956917972724,
+      "direct_nearest_sample": 645,
+      "direct_amplitude_theoretical": 0.21693045781865616,
+      "direct_nearest_sample_value": 0.21342448890209198,
+      "peak_abs": 0.3158835470676422,
+      "peak_sample": 1292,
+      "length_samples": 105643,
+      "duration_s": 2.2008958333333335,
+      "rt": {
+        "EDT": {
+          "seconds": 0.9515362400395652,
+          "r_squared": 0.9416891374955724,
+          "slope_db_per_s": -63.05592732601039,
+          "intercept_db": -1.840199605754923
+        },
+        "T20": {
+          "seconds": 1.244787585669114,
+          "r_squared": 0.990675692029269,
+          "slope_db_per_s": -48.20099484503458,
+          "intercept_db": -3.7512463103126645
+        },
+        "T30": {
+          "seconds": 1.3873640433884697,
+          "r_squared": 0.9910534851261296,
+          "slope_db_per_s": -43.24748092321697,
+          "intercept_db": -4.8438384902979905
+        }
+      },
+      "short_cutoff_rt": {
+        "EDT": {
+          "seconds": 0.9515330912611822,
+          "r_squared": 0.9416894727530805,
+          "slope_db_per_s": -63.056135988370855,
+          "intercept_db": -1.840198791095573
+        },
+        "T20": {
+          "seconds": 1.2447301482309339,
+          "r_squared": 0.9906794815272467,
+          "slope_db_per_s": -48.2032190553709,
+          "intercept_db": -3.750973019755831
+        },
+        "T30": {
+          "seconds": 1.3869480951870776,
+          "r_squared": 0.9910728268578024,
+          "slope_db_per_s": -43.260450919691365,
+          "intercept_db": -4.841023118659112
+        }
+      },
+      "relative_l2_tail_difference_db": -60.76300923121478,
+      "response_at_762_db_nearest_fft_bin": 4.87009781579585,
+      "largest_local_peak_700_820_hz": 745.05615234375,
+      "largest_local_peak_700_820_db": 6.981406710649392,
+      "max_complex_response_change_700_820_abs": 0.0026739077872764217,
+      "direct_first_order_verified": true,
+      "octave_band_t30": {
+        "63": {
+          "seconds": 2.065730024790363,
+          "r_squared": 0.9884026551426341,
+          "slope_db_per_s": -29.045421850848587,
+          "intercept_db": -4.410877732393406
+        },
+        "125": {
+          "seconds": 1.821324494721165,
+          "r_squared": 0.9783307844425515,
+          "slope_db_per_s": -32.943058842013585,
+          "intercept_db": -6.042509544398195
+        },
+        "250": {
+          "seconds": 1.7117444458643383,
+          "r_squared": 0.9847154225427183,
+          "slope_db_per_s": -35.05196125798045,
+          "intercept_db": -6.031626919858874
+        },
+        "500": {
+          "seconds": 1.3312571073572574,
+          "r_squared": 0.9857486229617878,
+          "slope_db_per_s": -45.070181911823845,
+          "intercept_db": -6.180775944078935
+        },
+        "1000": {
+          "seconds": 1.3616646511684511,
+          "r_squared": 0.9814204616794933,
+          "slope_db_per_s": -44.06371271260784,
+          "intercept_db": -6.723115366757491
+        },
+        "2000": {
+          "seconds": 1.3438141159260972,
+          "r_squared": 0.9850381975305597,
+          "slope_db_per_s": -44.64903239883788,
+          "intercept_db": -6.0422758738823275
+        },
+        "4000": {
+          "seconds": 1.2535878831302478,
+          "r_squared": 0.984626792797529,
+          "slope_db_per_s": -47.862619611620794,
+          "intercept_db": -5.23626735419658
+        },
+        "8000": {
+          "seconds": 1.2449053178949738,
+          "r_squared": 0.9968637796300439,
+          "slope_db_per_s": -48.19643641771469,
+          "intercept_db": -4.549576776481353
+        }
+      },
+      "midband_354_1414_hz_t30": {
+        "seconds": 1.3552512518236708,
+        "r_squared": 0.9874019367761813,
+        "slope_db_per_s": -44.27223359451764,
+        "intercept_db": -6.516207014064191
+      }
+    }
+  }
+}

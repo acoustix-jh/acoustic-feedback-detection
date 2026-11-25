@@ -1,0 +1,35 @@
+{
+  "fs": 48000,
+  "impulse_sample": 48000,
+  "impulse_amplitude": 0.25118863582611084,
+  "ir_duration_s": 1.7306666666666666,
+  "send_db": -15.0,
+  "send_note": "assumed -15 dB, return unity; original exact send value unconfirmed",
+  "model": "y=v+F*u; z=K(t)*y; q=delay(EQ(z)); u=q+send*(r*q)",
+  "MSG_V2_db": -7.966538465483746,
+  "MSG_V3_db": -19.67107275758458,
+  "critical_V2_hz": 761.9883253600514,
+  "critical_V3_hz": 763.4799265484826,
+  "observed_final_peak_hz": 763.5040283203125,
+  "gain_start_db": -25.67107275758458,
+  "gain_end_db": -18.17107275758458,
+  "ramp_s": [
+    0.25,
+    2.75
+  ],
+  "stable_gain_cap_db": -22.67107275758458,
+  "cross_s": 2.25,
+  "onset_s": 3.3656875,
+  "onset_definition": "centered 200ms demod envelope >= -55 dBFS and >=10 dB above stable control for 200ms",
+  "duration_s": 5.5,
+  "max_return_residual": 2.636779683484747e-16,
+  "listening_gain_db": 8.0,
+  "limitations": [
+    "mono L response only, fixed LTI approximation of plugin, no exact stereo reconstruction",
+    "original send level unconfirmed",
+    "same designed EQ and delay as V2; gain shifted to new MSG",
+    "relative units, no calibrated SPL or ADC level",
+    "IR recording ends at 2.731s total, tail at very low level but not fully recorded",
+    "no injected tone or noise"
+  ]
+}
